@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mcaaddon.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "dynasty.MarriageLogicMixin"
+    ,"ai.VillagerEntityMixin"
+    ,"rpg.VillagerEntityDataMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

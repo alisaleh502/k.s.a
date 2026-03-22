@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "mcaaddon",
+  "version": "${version}",
+  "name": "MCA Addon",
+  "description": "Custom add-on for Minecraft Comes Alive Reborn.",
+  "authors": [
+    "Jules"
+  ],
+  "contact": {
+    "homepage": "https://example.com/",
+    "sources": "https://github.com/mcaaddon"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/mcaaddon/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mcaaddon.McaAddon"
+    ],
+    "client": [
+      "com.mcaaddon.McaAddonClient"
+    ]
+  },
+  "mixins": [
+    "mcaaddon.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "mca": "*"
+  }
+}
